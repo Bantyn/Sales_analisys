@@ -1,0 +1,60 @@
+File name: business_analytics.csv
+
+🗓️ Transaction Info
+Column Name		Description
+
+transaction_id		Unique transaction ID
+date			Transaction date
+month			Month
+year			Year
+sales_channel		Online / Offline
+store_location		Store / City
+
+👥 Customer 		Details
+Column Name		Description
+
+customer_id		Customer ID
+customer_name		Customer name
+gender			Gender
+age			Age
+city			City
+customer_type		New / Returning
+
+📦 Product & Inventory
+Column Name		Description
+
+product_id		Product ID
+product_name		Product name
+category		Product category
+supplier_name		Supplier
+cost_price		Cost per unit
+selling_price		Selling price per unit
+opening_stock		Stock at start
+quantity_sold		Units sold
+closing_stock		Remaining stock
+reorder_level		Minimum stock limit
+
+💰 Sales & Profit Analysis
+Column Name		Description
+
+total_sales		Quantity × selling price
+total_cost		Quantity × cost price
+gross_profit		Sales − Cost
+operating_expense	Rent, salary, logistics
+net_profit		Gross profit − expenses
+profit_margin_percent	Net profit %
+
+💳 Payment Details
+Column Name		Description
+
+payment_method		Cash / UPI / Card
+payment_status		Paid / Pending
+
+🔮 Forecasting & Business Intelligence
+Column Name	Description
+
+historical_avg_sales	Average past sales
+season			Festival / Normal
+demand_trend		Increasing / Stable / Decreasing
+forecasted_demand	Predicted sales
+stock_status		Normal / Low / Overstock
