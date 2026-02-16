@@ -1,0 +1,59 @@
+Firebase CRUD Code
+
+import {Component} from "@angular/core";
+import {db} from "./firebase.config";
+import {Collection,addDoc,getDoc,updateDoc,DeleteDoc,doc} from "@firebase/firestore"
+@Component({
+
+})
+
+export class AppComponent{
+    student : any[] = [];
+    // Insert
+    async addStudent(){
+        await addDoc(collection(db,"student"),{
+            "name":"banty",
+            "password":"123456"
+        });
+        alert("Data Added")
+    }
+
+    // Read
+    async getData(){
+        const data = await getDocs(collection(db,"student"));
+
+        this.student = data.docs.map(doc=> ({
+            id:doc.id;
+            ...doc:data()
+        }))
+    }
+
+    //update 
+    async updateData(id:string){
+        await updateDoc(doc(db,"student",id),{
+            salary:12000
+        });
+    }
+
+    //Delete 
+    async deleteData(id:string){
+        await deleteDoc(doc(db,"student",id));
+    }
+}
+
+
+app.component.html
+
+<body>
+    <button (click)="addData()">Add</button>
+    <button (click)="getData()">Get data</button>
+    <div *ngFor="let i of students">
+        name: {{i.name}} password : {{i.password}}
+        <button (click)="updateData(i.id)">
+            Update data
+        </button>
+        <button (click)="deleteData(i.id)">
+            delete data
+        </button>
+    </div>
+</body>
