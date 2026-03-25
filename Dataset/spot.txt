@@ -1,0 +1,55 @@
+1️⃣ Core Track Information (7)
+    track_id
+    track_name
+    artist_name
+    album_name
+    release_date
+    genre
+    popularity
+
+2️⃣ Audio Features (13)
+    danceability
+    energy
+    loudness
+    speechiness
+    acousticness
+    instrumentalness
+    liveness
+    valence
+    tempo
+    duration_ms
+    key
+    mode
+    time_signature
+
+3️⃣ Streaming & Performance Metrics (10)
+    streams
+    daily_streams
+    playlist_count
+    playlist_reach
+    chart_position
+    weeks_on_chart
+    skip_rate
+    completion_rate
+    save_count
+    share_count
+
+4️⃣ Engineered / Master-Level Features (7)
+    engagement_score
+    virality_score
+    artist_avg_popularity
+    tempo_bucket
+    mood_score
+    season
+    is_weekend_release
+
+
+Total 37 Coloumns 
+
+
+Dependent variable(column) : "popularity"
+
+
+
+
+
